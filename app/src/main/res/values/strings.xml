@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="app_name">Lipi Keyboard</string>
-    <string name="ime_service_label">Lipi Keyboard (Bangla &amp; English)</string>
-    <string name="subtype_bangla_avro">Bangla (Avro Phonetic)</string>
-    <string name="subtype_bangla_probhat">Bangla (Probhat)</string>
-    <string name="subtype_english_us">English (QWERTY)</string>
-</resources>
